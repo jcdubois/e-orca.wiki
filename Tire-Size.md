@@ -1,7 +1,4 @@
 ETRTO 406 (20")
-
-***
-
 * Front: maximum 42 mm (42-406)
 * Rear: maximum 47 mm (47-406)
 
